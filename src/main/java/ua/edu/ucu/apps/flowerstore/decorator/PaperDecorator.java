@@ -4,17 +4,19 @@ import ua.edu.ucu.apps.flowerstore.store.Item;
 
 /** TODO: see the price in the README. */
 public class PaperDecorator extends ItemDecorator {
+    private static final double PAPER_PRICE = 13.0;
+
     public PaperDecorator(Item item) {
         super(item);
     }
 
     @Override
     public double getPrice() {
-        throw new UnsupportedOperationException("TODO");
+        return super.getPrice() + PAPER_PRICE;
     }
 
     @Override
     public String getDescription() {
-        throw new UnsupportedOperationException("TODO");
+        return super.getDescription() + ", wrapped in paper";
     }
 }
